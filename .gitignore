@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large raw downloads (keep them on your computer, not in Git)
+data/raw/nyc311_*.csv
+data/multiner/
+*.zip
+
+# Model cache
+.cache/
+models/
+
+# PRIVATE — never commit participant data, consent forms or personal notes
+data/participants/
+consent/
+*_PRIVATE*
+
+# Local research material and generated outputs
+/data/
+/docs/
+/results/
+/notebooks/
+/CHANGELOG.md
+.env*
